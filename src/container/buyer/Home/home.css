@@ -1,0 +1,125 @@
+.category-wrap {
+  margin-top: 0 !important;
+  display: flex;
+  justify-content: center;
+}
+.category-wrap li:not(:last-child) {
+  margin-right: 20px;
+}
+
+.category-home-grid .MuiCardContent-root {
+  background-color: #fafafa;
+}
+
+.carousel .control-dots .dot.selected,
+.carousel .control-dots .dot:hover.selected {
+  background-color: #000000;
+}
+
+.shop-now-box {
+  margin: 0px 15px;
+}
+
+.top-slider {
+  height: 411px;
+  overflow: hidden;
+  background-color: #c9c9c9;
+}
+.top-slider .react-multi-carousel-list {
+  height: 100%;
+  align-items: inherit;
+}
+.top-slider .react-multiple-carousel__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translate(0, -50%);
+  z-index: 2 !important;
+}
+.top-slider .image-item {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.jeb-cust-slide .react-multiple-carousel__arrow:hover,
+.jeb-cust-slide .react-multiple-carousel__arrow {
+  background: transparent !important;
+}
+.jeb-cust-slide .react-multiple-carousel__arrow--left {
+  left: calc(0% - 17px) !important;
+}
+.jeb-cust-slide .react-multiple-carousel__arrow::before {
+  color: #000;
+  font-weight: 700;
+}
+.jeb-cust-slide .react-multiple-carousel__arrow--right {
+  right: calc(0% - 17px);
+}
+
+@media (max-width: 767px) {
+  .home-wrapper .css-z39whn {
+    padding-top: 30px;
+  }
+  .home-wrapper .css-1a8ogn0-MuiCardContent-root {
+    padding: 10px;
+  }
+  .home-wrapper .shop-now-box {
+    margin: 0px 3px;
+  }
+  .home-wrapper .shop-now-grid > .css-46bh2p-MuiCardContent-root {
+    padding-top: 0;
+  }
+  .css-idvdqs-MuiCardContent-root:last-child {
+    padding-bottom: 0px !important;
+  }
+  .category-home-grid .MuiCardContent-root {
+    padding-bottom: 0 !important;
+  }
+  .top-slider {
+    height: 268px;
+  }
+  .top-slider .image-item {
+    background-size: contain;
+    background-position: unset;
+  }
+  .top-slider .react-multiple-carousel__arrow {
+    display: none;
+  }
+  .top-slider .react-multi-carousel-dot button {
+    width: 21px;
+    height: 4px;
+    background: #D1D2D2;
+    border: unset;
+  }
+  .top-slider .react-multi-carousel-dot--active button {
+    background: #00B4D7 !important;
+  }
+  .jeb-cust-slide .react-multiple-carousel__arrow {
+    background: #fff !important;
+    box-shadow: 0px 1px 5px rgba(0, 0, 0, 0.2901960784);
+    border-radius: unset;
+    min-width: 29px;
+    min-height: 22px;
+    font-size: 11px;
+    text-align: center;
+    top: 44%;
+    transform: translateY(-50%);
+  }
+  .jeb-cust-slide .react-multiple-carousel__arrow::before {
+    font-size: 14px;
+  }
+  .jeb-cust-slide .react-multiple-carousel__arrow--left {
+    left: calc(0% + 6px) !important;
+  }
+  .jeb-cust-slide .react-multiple-carousel__arrow--right {
+    right: calc(0% + 6px);
+  }
+  .brewers-grid .css-5gesyn-MuiImageList-root {
+    gap: 8px !important;
+  }
+  .brand-grid .css-k1h1aa-MuiGrid2-root > div {
+    min-height: 72px;
+  }
+}/*# sourceMappingURL=home.css.map */

@@ -1,0 +1,46 @@
+.topsell-machine-grid .tm-inner-block {
+  padding: 20px;
+}
+.topsell-machine-grid .MuiGrid2-root .ts-card {
+  padding: 20px;
+}
+.topsell-machine-grid .MuiGrid2-root .ts-card .MuiCardContent-root .MuiTypography-root {
+  color: #3D3D3D;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.topsell-machine-grid .MuiGrid2-root:nth-child(1) .ts-card {
+  background-color: #E1FAFF;
+}
+.topsell-machine-grid .MuiGrid2-root:nth-child(2) .ts-card {
+  background-color: #FFEFDB;
+}
+.topsell-machine-grid .MuiGrid2-root:nth-child(3) .ts-card {
+  background-color: #FFD9E7;
+}
+.topsell-machine-grid .MuiGrid2-root:nth-child(4) .ts-card {
+  background-color: #E8FFE8;
+}
+.topsell-machine-grid .MuiGrid2-root:nth-child(5) .ts-card {
+  background-color: #F6F2F2;
+}
+.topsell-machine-grid .MuiGrid2-root:nth-child(6) .ts-card {
+  background-color: #D6E4FF;
+}
+
+.filter-drop {
+  border: 1px solid rgb(195, 195, 195);
+}
+
+@media (max-width: 900px) {
+  .topsell-machine-grid .MuiGrid2-root .ts-card {
+    padding: 5px;
+  }
+}
+@media (max-width: 600px) {
+  .topsell-machine-grid .MuiGrid2-root .ts-card {
+    padding: 5px;
+  }
+}/*# sourceMappingURL=Domestic-machine.css.map */

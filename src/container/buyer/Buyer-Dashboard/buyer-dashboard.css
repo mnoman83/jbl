@@ -1,0 +1,11 @@
+@media (max-width: 991.98px) {
+  .dash-content-wrap h5 {
+    font-size: 14px;
+  }
+  .dash-content-wrap h6 {
+    font-size: 14px;
+  }
+  .dash-content-wrap .MuiCardContent-root .MuiTypography-root {
+    font-size: 12px;
+  }
+}

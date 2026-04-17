@@ -1,0 +1,114 @@
+# GitHub Actions workflow for Node.js CI/CD
+name: Node.js CI/CD
+
+# Trigger the workflow on pushes to main and dev branches 
+on:
+  push:
+    branches:
+      - stg-staging
+      - LiveAE
+      - LiveSA
+      - LiveOM
+      - LiveIN
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    # Define Node.js versions to test
+    strategy:
+      matrix:
+        node-version: [16]
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v2
+
+    - name: Use Node.js ${{ matrix.node-version }}
+      uses: actions/setup-node@v3
+      with:
+        node-version: ${{ matrix.node-version }}
+        cache: 'npm'
+        cache-dependency-path: './package-lock.json'
+
+    - name: Print npm version
+      run: npm --version
+
+    - name: Print Node.js version
+      run: node --version
+
+    - name: Install dependencies
+      run: npm install --legacy-peer-deps
+
+    - name: Run npm build
+      run: CI=false npm run build
+
+    - name: Check build
+      run: ls build
+
+    # Deployment to Staging Server stg-staging 
+    - name: 📂 Deployment to Staging Server from stg-staging
+      if: github.event_name == 'push' && github.ref == 'refs/heads/stg-staging' 
+      uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+      with:
+        server: ${{ secrets.STG_SERVER_HOST }}
+        username: ${{ secrets.STG_USERNAME_MAIN }}
+        port: 2283
+        ssh_private_key: ${{ secrets.STG_SSH_PRIVATE_KEY_MAIN }}
+        remote_path: /home/${{ secrets.STG_USERNAME_MAIN }}/public_html/dist
+        local_path: './build/*'
+        sftpArgs: '-o ConnectTimeout=5'
+    
+    # Deployment to Main Server if the branch is LiveAE 
+    - name: 📂 Deployment to Prod Server from LiveAE
+      if: github.event_name == 'push' && github.ref == 'refs/heads/LiveAE' 
+      uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+      with:
+        server: ${{ secrets.SERVER_HOST }}
+        username: ${{ secrets.USERNAME }}
+        port: 2283
+        ssh_private_key: ${{ secrets.SSH_PRIVATE_KEY }}
+        remote_path: /home/${{ secrets.USERNAME }}/public_html/dist
+        local_path: './build/*'
+        sftpArgs: '-o ConnectTimeout=5'
+
+    # Deployment to Main Server if the branch is LiveSA 
+    - name: 📂 Deployment to Prod Server LiveSA
+      if: github.event_name == 'push' && github.ref == 'refs/heads/LiveSA'
+      uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+      with:
+        server: ${{ secrets.SERVER_HOST }}
+        username: ${{ secrets.USERNAME_SA }}
+        port: 2283
+        ssh_private_key: ${{ secrets.SSH_PRIVATE_KEY_SA }}
+        remote_path: /home/${{ secrets.USERNAME_SA }}/public_html/dist
+        local_path: './build/*'
+        sftpArgs: '-o ConnectTimeout=5'
+
+    # Deployment to Main Server if the branch is LiveOM 
+    - name: 📂 Deployment to Prod Server LiveOM
+      if: github.event_name == 'push' && github.ref == 'refs/heads/LiveOM'
+      uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+      with:
+        server: ${{ secrets.OM_SERVER_HOST }}
+        username: ${{ secrets.OM_USERNAME }}
+        port: 2283
+        ssh_private_key: ${{ secrets.OM_SSH_PRIVATE_KEY }}
+        remote_path: /home/${{ secrets.OM_USERNAME }}/public_html/dist
+        local_path: './build/*'
+        sftpArgs: '-o ConnectTimeout=5'
+
+    # Deployment to Main Server if the branch is LiveIN 
+    - name: 📂 Deployment to Prod Server from LiveIN
+      if: github.event_name == 'push' && github.ref == 'refs/heads/LiveIN' 
+      uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+      with:
+        server: ${{ secrets.IN_SERVER_HOST }}
+        username: ${{ secrets.IN_USERNAME }}
+        port: 2283
+        ssh_private_key: ${{ secrets.IN_SSH_PRIVATE_KEY }}
+        remote_path: /home/${{ secrets.IN_USERNAME }}/public_html/dist
+        local_path: './build/*'
+        sftpArgs: '-o ConnectTimeout=5'
+
+

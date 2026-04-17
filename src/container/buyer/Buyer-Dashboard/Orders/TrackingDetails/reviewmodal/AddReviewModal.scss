@@ -1,0 +1,126 @@
+.reviews-modal {
+    .MuiDialog-paper {
+      border-radius: 8px;
+      padding: 20px;
+      max-width: 600px;
+      width: 100%;
+    }
+  
+    .review-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #333;
+      text-align: center;
+      margin-bottom: 10px;
+    }
+  
+    .product-image img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-right: 15px;
+    }
+  
+    .product-details {
+      flex: 1;
+  
+      h5 {
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #333;
+        margin: 0;
+      }
+  
+      .rating-star-tag {
+        display: flex;
+        align-items: center;
+        margin-top: 5px;
+  
+        .user-rating-star {
+          display: flex;
+          align-items: center;
+          font-size: 1rem;
+  
+          &.green {
+            color: #4caf50;
+          }
+  
+          &.orange {
+            color: #ff9800;
+          }
+  
+          &.red {
+            color: #f44336;
+          }
+  
+          svg {
+            margin-left: 5px;
+          }
+        }
+  
+        .rating-tag {
+          margin-left: 10px;
+          font-size: 0.875rem;
+          color: #666;
+        }
+      }
+    }
+  
+    .input-field-wrap {
+      label {
+        font-size: 1rem;
+        font-weight: 500;
+        margin-bottom: 5px;
+        display: block;
+        color: #444;
+      }
+  
+      input,
+      textarea {
+        font-family: 'Poppins', sans-serif;
+      }
+  
+      .MuiTextField-root {
+        margin-bottom: 15px;
+      }
+    }
+  
+    .MuiButton-root {
+      text-transform: none;
+      font-weight: 500;
+      font-size: 1rem;
+  
+      &:disabled {
+        background-color: #ddd !important;
+        color: #999;
+      }
+    }
+  
+    .MuiRating-root {
+      color: #439840;
+  
+      .MuiRating-iconEmpty {
+        color: #dddada;
+      }
+    }
+  
+    @media (max-width: 600px) {
+      .product-image img {
+        margin-bottom: 10px;
+        width: 80px;
+        height: 80px;
+      }
+  
+      .product-details {
+        h5 {
+          font-size: 1rem;
+        }
+  
+        .rating-tag {
+          font-size: 0.75rem;
+        }
+      }
+    }
+  }
+  

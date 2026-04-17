@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico?v=2" />
+    <link rel="shortcut icon" href="%PUBLIC_URL%/favicon.ico?v=2" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="" />
+    <meta property="og:title" content="Jebelz" />
+    <meta name="google-site-verification" content="P829tKHDH9H1aRDnPRU2UWpukyez_VhczqwGqdmfTCs" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/favicon.ico" />
+    <!--
+      manifest.json provides metadata used when your web app is installed on a
+      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
+    -->
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- <link rel="stylesheet" href=" https://cdn.jsdelivr.net/npm/semantic-ui/dist/semantic.min.css" /> -->
+
+    <!--
+      Notice the use of %PUBLIC_URL% in the tags above.
+      It will be replaced with the URL of the `public` folder during the build. 
+      Only files inside the `public` folder can be referenced from the HTML.
+
+      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
+      work correctly both with client-side routing and a non-root public URL.
+      Learn how to configure a non-root public URL by running `npm run build`.
+    -->
+    <title>Buy Coffee Machines, Barista Tools and Beans in the UAE</title>
+    
+    <!-- <script>
+    let subdomain;
+    const host = window.location.pathname;
+    const store = host.split("/")
+    let script = document.createElement('script');
+    script.async = true;
+    script.src = `${window.location.origin}/script_${store[1]}.js`;
+    document.head.appendChild(script);
+
+  </script> -->
+
+    <style>
+      .cms-home main#maincontent {
+        background: #f1f3f6 !important;
+      }
+      .cms-home .column.main {
+        padding-bottom: 0px;
+      }
+      .inc-vat {
+        display: none;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        window.addEventListener('load', function() {
+          setTimeout(function() {
+            const store = window.location.pathname.split("/")[1] || "en";
+            const scriptsToLoad = [
+              `${window.location.origin}/script_${store}.js`,
+            ];
+            
+            scriptsToLoad.forEach(function(src) {
+              const script = document.createElement('script');
+              script.src = src;
+              script.async = true;
+              document.head.appendChild(script);
+            });
+            
+          }, 500); 
+        });
+      });
+    </script>
+    <!-- <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "ou7t3dubit");
+</script> -->
+    <!--
+      This HTML file is a template.
+      If you open it directly in the browser, you will see an empty page.
+
+      You can add webfonts, meta tags, or analytics to this file.
+      The build step will place the bundled scripts into th
+      e <body> tag.
+
+      To begin the development, run `npm start` or `yarn start`.
+      To create a production bundle, use `npm run build` or `yarn build`.
+    -->
+  </body>
+</html>

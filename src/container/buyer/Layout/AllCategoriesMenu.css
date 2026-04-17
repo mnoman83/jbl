@@ -1,0 +1,2038 @@
+#header20 .headerHelpMenu ul,
+.login-box {
+  box-shadow: rgba(0, 0, 0, .4) 0 0 4px;
+  color: #0d55d4 !important
+}
+
+#header20 .headerHelpMenu ul,
+#header20 .support .headerHelpMenu .menuLink,
+.login-box {
+  color: #0d55d4 !important
+}
+
+@media screen and (min-width:600px) {
+  body#newSite {
+    margin-top: -7px !important
+  }
+}
+
+@media screen and (max-width:600px) {
+
+  #header20 .l-show,
+  #header20 .m-show,
+  #header20 .s-hide {
+    display: none
+  }
+
+  #header20 .s-show {
+    display: block
+  }
+
+  #header20 .col-s-center {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    float: none
+  }
+}
+
+#header20 {
+  z-index: 999;
+  position: absolute;
+  left: 0;
+  margin-top: 35px
+}
+
+#header20 .pointer {
+  cursor: pointer
+}
+
+.side-hover {
+  padding-top: 25px
+}
+
+#header20 * {
+  line-height: 27px;
+  text-align: left
+}
+
+#header20 .link20 {
+  font-weight: 600;
+  color: #0050d7;
+  text-decoration: none
+}
+
+#header20 .link20:hover {
+  color: #0056b3
+}
+
+#header20 .baseline {
+  color: #555;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 27px;
+  display: block;
+  cursor: pointer
+}
+
+#header20 .fw100,
+.ucartz-new-btn {
+  font-weight: 100
+}
+
+#header20 .menu20Content a {
+  position: relative;
+  z-index: 9
+}
+
+#header20 .westSide .baseline {
+  margin-left: .5em
+}
+
+#header20 .newButton20 {
+  margin: 1em auto;
+  background: #0050d7;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 4px 6px #000E9C00;
+  border-radius: 6px;
+  display: inline-block;
+  padding: .3em 1em;
+  box-sizing: border-box
+}
+
+#header20 #profilIcon,
+#header20 #profileContainer,
+#header20 .mobileSupportMenu,
+.login-box,
+.menu20Content {
+  display: none
+}
+
+#header20 .newButton20:hover {
+  border-color: #000e9c;
+  background-color: #000e9c;
+  color: #fff !important;
+  text-decoration: none
+}
+
+#header20 .newButton20:active {
+  border-color: #00185e;
+  background-color: #00185e;
+  color: #fff !important;
+  text-decoration: none
+}
+
+#header20 .support .headerHelpMenu,
+#header20 .support .menuLink,
+#header20 .white {
+  color: #fff !important
+}
+
+#header20 .col-s-1 {
+  width: calc((1/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-10:not(.noMargin),
+#header20 .col-s-11:not(.noMargin),
+#header20 .col-s-12:not(.noMargin),
+#header20 .col-s-1:not(.noMargin),
+#header20 .col-s-2:not(.noMargin),
+#header20 .col-s-3:not(.noMargin),
+#header20 .col-s-4:not(.noMargin),
+#header20 .col-s-5:not(.noMargin),
+#header20 .col-s-6:not(.noMargin),
+#header20 .col-s-7:not(.noMargin),
+#header20 .col-s-8:not(.noMargin),
+#header20 .col-s-9:not(.noMargin) {
+  margin: 0 8px
+}
+
+#header20 .col-s-1.noMargin,
+#header20 .col-s-1.noMargin-s {
+  width: calc(1/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-1.border {
+  width: calc((1/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-1.borderWithMargin {
+  width: calc((1/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-2 {
+  width: calc((2/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-2.noMargin,
+#header20 .col-s-2.noMargin-s {
+  width: calc(2/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-2.border {
+  width: calc((2/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-2.borderWithMargin {
+  width: calc((2/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-3 {
+  width: calc((3/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-3.noMargin,
+#header20 .col-s-3.noMargin-s {
+  width: calc(3/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-3.border {
+  width: calc((3/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-3.borderWithMargin {
+  width: calc((3/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-4 {
+  width: calc((4/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-4.noMargin,
+#header20 .col-s-4.noMargin-s {
+  width: calc(4/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-4.border {
+  width: calc((4/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-4.borderWithMargin {
+  width: calc((4/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-5 {
+  width: calc((5/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-5.noMargin,
+#header20 .col-s-5.noMargin-s {
+  width: calc(5/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-5.border {
+  width: calc((5/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-5.borderWithMargin {
+  width: calc((5/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-6 {
+  width: calc((6/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-6.noMargin,
+#header20 .col-s-6.noMargin-s {
+  width: calc(6/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-6.border {
+  width: calc((6/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-6.borderWithMargin {
+  width: calc((6/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-7 {
+  width: calc((7/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-7.noMargin,
+#header20 .col-s-7.noMargin-s {
+  width: calc(7/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-7.border {
+  width: calc((7/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-7.borderWithMargin {
+  width: calc((7/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-8 {
+  width: calc((8/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-8.noMargin,
+#header20 .col-s-8.noMargin-s {
+  width: calc(8/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-8.border {
+  width: calc((8/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-8.borderWithMargin {
+  width: calc((8/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-9 {
+  width: calc((9/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-9.noMargin,
+#header20 .col-s-9.noMargin-s {
+  width: calc(9/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-9.border {
+  width: calc((9/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-9.borderWithMargin {
+  width: calc((9/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-10 {
+  width: calc((10/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-10.noMargin,
+#header20 .col-s-10.noMargin-s {
+  width: calc(10/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-10.border {
+  width: calc((10/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-10.borderWithMargin {
+  width: calc((10/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-11 {
+  width: calc((11/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-11.noMargin,
+#header20 .col-s-11.noMargin-s {
+  width: calc(11/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-11.border {
+  width: calc((11/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-11.borderWithMargin {
+  width: calc((11/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 .col-s-12 {
+  width: calc((12/12 * 100%) - (8px * 2) - 0 * 1px)
+}
+
+#header20 .col-s-12.noMargin,
+#header20 .col-s-12.noMargin-s {
+  width: calc(12/12 * 100% - 0 * 1px)
+}
+
+#header20 .col-s-12.border {
+  width: calc((12/12 * 100%) - 1px - 0 * 1px)
+}
+
+#header20 .col-s-12.borderWithMargin {
+  width: calc((12/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+}
+
+#header20 ul li {
+  margin-left: 0
+}
+
+.bg-muted {
+  background-color: #f8faff;
+  padding-top: 1.5rem !important;
+  padding-bottom: 3rem !important
+}
+
+@media only screen and (min-width:992px) {
+  #header20 .col-l-1 {
+    width: calc((1/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-10:not(.noMargin),
+  #header20 .col-l-11:not(.noMargin),
+  #header20 .col-l-12:not(.noMargin),
+  #header20 .col-l-1:not(.noMargin),
+  #header20 .col-l-2:not(.noMargin),
+  #header20 .col-l-3:not(.noMargin),
+  #header20 .col-l-4:not(.noMargin),
+  #header20 .col-l-5:not(.noMargin),
+  #header20 .col-l-6:not(.noMargin),
+  #header20 .col-l-7:not(.noMargin),
+  #header20 .col-l-8:not(.noMargin),
+  #header20 .col-l-9:not(.noMargin) {
+    margin: 0 8px
+  }
+
+  #header20 .col-l-1.noMargin,
+  #header20 .col-l-1.noMargin-s {
+    width: calc(1/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-1.border {
+    width: calc((1/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-1.borderWithMargin {
+    width: calc((1/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-2 {
+    width: calc((2/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-2.noMargin,
+  #header20 .col-l-2.noMargin-s {
+    width: calc(2/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-2.border {
+    width: calc((2/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-2.borderWithMargin {
+    width: calc((2/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-3 {
+    width: calc((3/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-3.noMargin {
+    width: 250px
+  }
+
+  body.ar #header20 .col-l-3.noMargin {
+    float: right
+  }
+
+  #header20 .col-l-3.noMargin-s {
+    width: calc(3/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-3.border {
+    width: calc((3/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-3.borderWithMargin {
+    width: calc((3/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-4 {
+    width: calc((4/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-4.noMargin,
+  #header20 .col-l-4.noMargin-s {
+    width: calc(4/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-4.border {
+    width: calc((4/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-4.borderWithMargin {
+    width: calc((4/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-5 {
+    width: calc((5/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-5.noMargin,
+  #header20 .col-l-5.noMargin-s {
+    width: calc(5/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-5.border {
+    width: calc((5/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-5.borderWithMargin {
+    width: calc((5/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-6 {
+    width: calc((6/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-6.noMargin,
+  #header20 .col-l-6.noMargin-s {
+    width: calc(6/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-6.border {
+    width: calc((6/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-6.borderWithMargin {
+    width: calc((6/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-7 {
+    width: calc((7/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-7.noMargin,
+  #header20 .col-l-7.noMargin-s {
+    width: calc(7/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-7.border {
+    width: calc((7/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-7.borderWithMargin {
+    width: calc((7/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-8 {
+    width: calc((8/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-8.noMargin,
+  #header20 .col-l-8.noMargin-s {
+    width: calc(8/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-8.border {
+    width: calc((8/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-8.borderWithMargin {
+    width: calc((8/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-9 {
+    width: calc((9/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-9.noMargin,
+  #header20 .col-l-9.noMargin-s {
+    width: calc(9/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-9.border {
+    width: calc((9/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-9.borderWithMargin {
+    width: calc((9/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-10 {
+    width: calc((10/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-10.noMargin,
+  #header20 .col-l-10.noMargin-s {
+    width: calc(10/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-10.border {
+    width: calc((10/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-10.borderWithMargin {
+    width: calc((10/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-11 {
+    width: calc((11/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-11.noMargin,
+  #header20 .col-l-11.noMargin-s {
+    width: calc(11/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-11.border {
+    width: calc((11/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-11.borderWithMargin {
+    width: calc((11/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-l-12 {
+    width: calc((12/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-l-12.noMargin,
+  #header20 .col-l-12.noMargin-s {
+    width: calc(12/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-l-12.border {
+    width: calc((12/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-l-12.borderWithMargin {
+    width: calc((12/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .l-hide {
+    display: none
+  }
+
+  #header20 #header20 .offBg .row div.col-s-12.col-m-12.col-l-3 {
+    margin-right: 0 !important
+  }
+}
+
+li.index-0 {
+  margin-left: 110px
+}
+
+.titleAllCatMenu.coffee .menuIcon {
+  background-image: url("../../../NewAssets/image/Coffee.svg")
+}
+
+.titleAllCatMenu.beverages .menuIcon {
+  background-image: url("../../../NewAssets/image/Beverages.svg")
+}
+
+.titleAllCatMenu.domestic-coffee-machines .menuIcon {
+  background-image: url("../../../NewAssets/image/HomeCoffeeMachines.svg")
+}
+
+.titleAllCatMenu.commercial-coffee-machines .menuIcon,
+body.ar .titleAllCatMenu.commercial-coffee-machines1 .menuIcon {
+  background-image: url("../../../NewAssets/image/CafeCoffeeMachine.svg")
+}
+
+.titleAllCatMenu.office-coffee-machines .menuIcon {
+  background-image: url("../../../NewAssets/image/OfficeMachine.svg")
+}
+
+.titleAllCatMenu.espresso-coffee-grinders .menuIcon {
+  background-image: url("../../../NewAssets/image/CoffeeGrinders.svg")
+}
+
+.titleAllCatMenu.manual-brewers .menuIcon {
+  background-image: url("../../../NewAssets/image/Brew.svg")
+}
+
+.titleAllCatMenu.water-filteration .menuIcon {
+  background-image: url("../../../NewAssets/image/WaterFiltrations.svg")
+}
+
+.titleAllCatMenu.coffee-accessories .menuIcon {
+  background-image: url("../../../NewAssets/image/CoffeeAccessories.svg")
+}
+
+.titleAllCatMenu.coffee-roasters .menuIcon {
+  background-image: url("../../../NewAssets/image/CoffeeRoasters.svg")
+}
+
+.titleAllCatMenu.used-machines .menuIcon {
+  background-image: url("../../../NewAssets/image/UsedMachines.svg")
+}
+
+.titleAllCatMenu.bundle-offers .menuIcon,
+body.ar .titleAllCatMenu.coffee-machine-grinder-bundle-offers .menuIcon {
+  background-image: url("../../../NewAssets/image/LayersIcon.svg")
+}
+
+.titleAllCatMenu.ice-makers .menuIcon,
+body.ar .titleAllCatMenu.ice-makers .menuIcon {
+  background-image: url("../../../NewAssets/image/Ice_maker_icon.svg")
+}
+
+.titleAllCatMenu.cafe-add-ons .menuIcon {
+  background-image: url("../../../NewAssets/image/Cafe_Ass_Ons.svg")
+}
+
+.titleAllCatMenu .menuIcon {
+  background-repeat: no-repeat;
+  background-size: 20px;
+  padding-left: 30px !important;
+  filter: hue-rotate(30deg) saturate(.4) opacity(.7)
+}
+
+body.ar .titleAllCatMenu .menuIcon {
+  margin-left: 5px
+}
+
+.titleAllCatMenu:hover>a>.menuIcon {
+  filter: none
+}
+
+#header20 .clear:after,
+#header20 .clear:before,
+#header20 .flex:after,
+#header20 .flex:before,
+#header20 .row:after,
+#header20 .row:before {
+  content: "";
+  content: "";
+  display: table;
+  width: 0 !important
+}
+
+#header20 .txtRight,
+body.ar #header20 .brands-container h2 {
+  text-align: right
+}
+
+#header20 #direction .item {
+  flex-wrap: wrap
+}
+
+#header20 .clear:after,
+#header20 .flex:after,
+#header20 .row:after {
+  clear: both
+}
+
+#header20 .clear,
+#header20 .flex,
+#header20 .row {
+  zoom: 1
+}
+
+#header20 .col-l-1,
+#header20 .col-l-10,
+#header20 .col-l-11,
+#header20 .col-l-12,
+#header20 .col-l-2,
+#header20 .col-l-3,
+#header20 .col-l-4,
+#header20 .col-l-5,
+#header20 .col-l-6,
+#header20 .col-l-7,
+#header20 .col-l-8,
+#header20 .col-l-9,
+#header20 .col-m-1,
+#header20 .col-m-10,
+#header20 .col-m-11,
+#header20 .col-m-12,
+#header20 .col-m-2,
+#header20 .col-m-3,
+#header20 .col-m-4,
+#header20 .col-m-5,
+#header20 .col-m-6,
+#header20 .col-m-7,
+#header20 .col-m-8,
+#header20 .col-m-9,
+#header20 .col-s-1,
+#header20 .col-s-10,
+#header20 .col-s-11,
+#header20 .col-s-12,
+#header20 .col-s-2,
+#header20 .col-s-3,
+#header20 .col-s-4,
+#header20 .col-s-5,
+#header20 .col-s-6,
+#header20 .col-s-7,
+#header20 .col-s-8,
+#header20 .col-s-9 {
+  float: left;
+  position: relative;
+  min-height: 1px
+}
+
+#header20 div.row,
+#header20 div.wrapper {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto
+}
+
+#header20 #languageChooser+.menu20Content ul li,
+#header20 .full {
+  width: 100%
+}
+
+#header20 .half {
+  width: 50% !important
+}
+
+#header20 .row.wrapper {
+  max-width: 1280px;
+  margin: 0 auto
+}
+
+#header20 .fw200 {
+  font-weight: 200
+}
+
+#header20 .fw400,
+#header20 .fw700 {
+  font-weight: 700
+}
+
+#header20 .fw600 {
+  font-weight: 600
+}
+
+#header20 .fw900 {
+  font-weight: 900
+}
+
+#header20 .row,
+#header20 .wrapper {
+  margin: 0 auto;
+  padding: 0 8px;
+  box-sizing: border-box
+}
+
+#header20 #profilIcon *,
+#header20 #profileContainer * {
+  text-align: center
+}
+
+#header20 .support {
+  line-height: 62px;
+  text-align: right;
+  color: #fff
+}
+
+#header20 .support * {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  vertical-align: middle
+}
+
+#header20 .support * .chLangTitl {
+  color: #051d62 !important
+}
+
+#header20 #changeLanguage {
+  top: 50px !important
+}
+
+#header20 #languageChooser {
+  margin-bottom: 3px !important
+}
+
+#header20 .noMargin {
+  margin: 0
+}
+
+#header20 .noPadding {
+  padding: 0
+}
+
+#header20 .headerHelpMenu {
+  display: inline-block;
+  position: relative;
+  box-sizing: border-box;
+  line-height: 2em;
+  cursor: default
+}
+
+#header20 .headerHelpMenu * {
+  box-sizing: border-box
+}
+
+#header20 .support .form * {
+  color: #212529 !important;
+  font-weight: 400
+}
+
+.login-box {
+  position: absolute;
+  left: -100px;
+  padding: 10px;
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  width: 300px;
+  z-index: 99999
+}
+
+.login-box .btn {
+  width: 100%;
+  margin-top: 10px;
+  background-color: #1f85ec;
+  color: #fff
+}
+
+.login-box .btn:hover {
+  background-color: #136edd
+}
+
+#header20 .headerHelpMenu ul {
+  display: none;
+  position: absolute;
+  z-index: 9999999;
+  background: #fff;
+  border-radius: 10px;
+  padding: 0;
+  margin: 0 !important;
+  left: -37px;
+  min-width: 115px;
+  top: 30px;
+  text-align: center
+}
+
+#header20 .headerHelpMenu:hover ul {
+  display: block;
+  text-align: center !important
+}
+
+#header20 .headerHelpMenu:hover ul:before {
+  content: "";
+  display: block;
+  height: 10px;
+  width: 10px;
+  background: #fff;
+  position: absolute;
+  transform: rotate(45deg);
+  top: -5px;
+  left: calc(50% - 6px);
+  box-shadow: rgba(0, 0, 0, .1) -3px -3px 2px;
+  z-index: -1
+}
+
+#header20 .headerHelpMenu:hover ul li {
+  list-style: none;
+  margin: 0 !important
+}
+
+#header20 .headerHelpMenu:hover ul li:first-child {
+  margin-top: 4px;
+  border-radius: 10px 10px 0 0
+}
+
+#header20 .headerHelpMenu:hover ul li:last-child {
+  border-radius: 0 0 10px 10px
+}
+
+#header20 .headerHelpMenu:hover ul li:last-childa:after {
+  content: "";
+  border-bottom: 0 solid #b3b3b3
+}
+
+#header20 .headerHelpMenu:hover ul li:hover {
+  background: #c0f1fe
+}
+
+#header20 .headerHelpMenu:hover ul li a {
+  color: #0d55d4 !important;
+  padding: 4px 8px;
+  display: inline-block;
+  width: 100%;
+  text-align: center
+}
+
+#header20 .headerHelpMenu:hover ul li a:after {
+  content: "";
+  display: block;
+  width: 85%;
+  border-bottom: 1px solid #b3b3b3;
+  margin-top: 4px;
+  position: absolute
+}
+
+#header20 .fsrem1 {
+  font-size: 1rem !important
+}
+
+@media screen and (min-width:768px) {
+  #header20 .col-m-1 {
+    width: calc((1/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-10:not(.noMargin),
+  #header20 .col-m-11:not(.noMargin),
+  #header20 .col-m-12:not(.noMargin),
+  #header20 .col-m-1:not(.noMargin),
+  #header20 .col-m-2:not(.noMargin),
+  #header20 .col-m-3:not(.noMargin),
+  #header20 .col-m-4:not(.noMargin),
+  #header20 .col-m-5:not(.noMargin),
+  #header20 .col-m-6:not(.noMargin),
+  #header20 .col-m-7:not(.noMargin),
+  #header20 .col-m-8:not(.noMargin),
+  #header20 .col-m-9:not(.noMargin) {
+    margin: 0 8px
+  }
+
+  #header20 .col-m-1.noMargin,
+  #header20 .col-m-1.noMargin-s {
+    width: calc(1/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-1.border {
+    width: calc((1/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-1.borderWithMargin {
+    width: calc((1/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-2 {
+    width: calc((2/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-2.noMargin,
+  #header20 .col-m-2.noMargin-s {
+    width: calc(2/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-2.border {
+    width: calc((2/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-2.borderWithMargin {
+    width: calc((2/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-3 {
+    width: calc((3/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  body.ar #header20 .col-m-12:not(.noMargin),
+  body.ar #header20 .col-m-3:not(.noMargin) {
+    margin-right: 0
+  }
+
+  #header20 .col-m-3.noMargin,
+  #header20 .col-m-3.noMargin-s {
+    width: calc(3/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-3.border {
+    width: calc((3/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-3.borderWithMargin {
+    width: calc((3/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-4 {
+    width: calc((4/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-4.noMargin,
+  #header20 .col-m-4.noMargin-s {
+    width: calc(4/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-4.border {
+    width: calc((4/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-4.borderWithMargin {
+    width: calc((4/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-5 {
+    width: calc((5/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-5.noMargin,
+  #header20 .col-m-5.noMargin-s {
+    width: calc(5/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-5.border {
+    width: calc((5/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-5.borderWithMargin {
+    width: calc((5/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-6 {
+    width: calc((6/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-6.noMargin,
+  #header20 .col-m-6.noMargin-s {
+    width: calc(6/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-6.border {
+    width: calc((6/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-6.borderWithMargin {
+    width: calc((6/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-7 {
+    width: calc((7/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-7.noMargin,
+  #header20 .col-m-7.noMargin-s {
+    width: calc(7/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-7.border {
+    width: calc((7/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-7.borderWithMargin {
+    width: calc((7/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-8 {
+    width: calc((8/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-8.noMargin,
+  #header20 .col-m-8.noMargin-s {
+    width: calc(8/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-8.border {
+    width: calc((8/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-8.borderWithMargin {
+    width: calc((8/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-9 {
+    width: calc((9/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-9.noMargin,
+  #header20 .col-m-9.noMargin-s {
+    width: calc(9/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-9.border {
+    width: calc((9/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-9.borderWithMargin {
+    width: calc((9/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-10 {
+    width: calc((10/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-10.noMargin,
+  #header20 .col-m-10.noMargin-s {
+    width: calc(10/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-10.border {
+    width: calc((10/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-10.borderWithMargin {
+    width: calc((10/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-11 {
+    width: calc((11/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-11.noMargin,
+  #header20 .col-m-11.noMargin-s {
+    width: calc(11/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-11.border {
+    width: calc((11/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-11.borderWithMargin {
+    width: calc((11/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .col-m-12 {
+    width: calc((12/12 * 100%) - (8px * 2) - 0 * 1px)
+  }
+
+  #header20 .col-m-12.noMargin,
+  #header20 .col-m-12.noMargin-s {
+    width: calc(12/12 * 100% - 0 * 1px)
+  }
+
+  #header20 .col-m-12.border {
+    width: calc((12/12 * 100%) - 1px - 0 * 1px)
+  }
+
+  #header20 .col-m-12.borderWithMargin {
+    width: calc((12/12 * 100%) - (8px * 2) - 2px - 0 * 1px)
+  }
+
+  #header20 .flex-container {
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex
+  }
+
+  #header20 #direction .item {
+    flex-wrap: wrap
+  }
+
+  #header20 .flex-container .item {
+    -webkit-align-items: center;
+    -ms-flex-align: center;
+    align-items: center;
+    display: inherit
+  }
+
+  #header20 .flex-container .item.stretch {
+    -webkit-align-items: stretch;
+    -ms-flex-align: stretch;
+    align-items: stretch
+  }
+
+  #header20 .row.flex-container {
+    -webkit-flex-direction: row;
+    -ms-flex-direction: row;
+    flex-direction: row
+  }
+
+  #header20 #changeLanguage * .chLangTitl {
+    margin-top: 0
+  }
+}
+
+@media screen and (min-width:992px) {
+  #block-ocmsheaderblock #header20 #ucartzLogo img {
+    margin: 7px auto !important
+  }
+
+  #header20 .a6dU7e,
+  #header20 .a6dU7eb,
+  #header20 .a6dU7ec {
+    position: relative;
+    text-decoration: none
+  }
+
+  #header20 .a6dU7e:after,
+  #header20 .a6dU7eb:after,
+  #header20 .a6dU7ec:after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%) scaleX(0);
+    transform-origin: 0% 50%;
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, .8);
+    transition: transform 250ms
+  }
+
+  #header20 .a6dU7e.hovered:after,
+  #header20 .a6dU7e:hover:after,
+  #header20 .a6dU7eb.hovered:after,
+  #header20 .a6dU7eb:hover:after,
+  #header20 .a6dU7ec.hovered:after,
+  #header20 .a6dU7ec:hover:after {
+    transform: translateX(-50%) scaleX(1)
+  }
+
+  #header20 .a6dU7ec:after {
+    background-color: #06b4d8;
+    height: 1px
+  }
+
+  #header20 .a6dU7eb:after {
+    background-color: #06b4d8;
+    height: 3px
+  }
+
+  #header20 .menu20 {
+    box-shadow: rgba(0, 0, 0, .5) 0 0 7px 0;
+    background: #fff
+  }
+
+  #header20 .menu20 .contentTitle {
+    line-height: 62px;
+    font-size: 1.3em
+  }
+
+  #header20 .menu20 .eastSide {
+    background-color: #a1a9ff;
+    margin: 0 0 0 8px !important;
+    float: right;
+    padding: 0 1em
+  }
+
+  #header20 .menu20 a:hover {
+    color: #000 !important
+  }
+
+  #header20 .menu20 ul,
+  #header20 .menu20 ul li.l1 {
+    margin: 0;
+    padding: 0
+  }
+
+  #header20 .menu20 ul.l2 .contentTitle {
+    margin-top: -30px !important
+  }
+
+  #header20 .menu20 ul li,
+  #header20 .menu20 ul li .menu20Content a {
+    color: #06b4d8;
+    line-height: 62px;
+    float: left;
+    list-style: none;
+    padding: 0 1em;
+    font-weight: 700;
+    font-size: 14px
+  }
+
+  #header20 .menu20 ul li .menu20Content a {
+    line-height: 20px;
+    padding: .5em 0;
+    text-decoration: none
+  }
+
+  #header20 .menu20 ul li .menu20Content a b {
+    color: #0050d7 !important
+  }
+
+  #header20 .menu20 ul li .menu20Content a:hover b {
+    color: #000e9c !important
+  }
+
+  #header20 .menu20 ul li .menu20Content a span {
+    color: #555;
+    font-weight: 400;
+    text-decoration: none !important
+  }
+
+  #header20 .menu20 ul .menuTitle {
+    line-height: 25px;
+    font-weight: initial;
+    display: flex;
+    text-decoration: none;
+    font-size: 13px;
+    padding: 10px 0 0;
+    margin-left: 25px;
+    margin-top: 10px
+  }
+
+  #header20 .menu20 .menu20Content .l3 li a:hover,
+  #header20 .menu20 .menu20Content .title.noL3 a:hover,
+  #header20 .menu20 ul .menuTitle:hover {
+    color: #06b4d8 !important
+  }
+
+  #header20 .menu20 ul li:hover {
+    color: #06b4d8;
+    cursor: pointer
+  }
+
+  #header20 .menu20 ul li:hover .menu20Content {
+    box-shadow: inset rgba(0, 0, 0, .1) 0 3px 3px, rgba(0, 0, 0, .2) 0 3px 3px;
+    display: block;
+    position: absolute;
+    background: #fff;
+    left: 0;
+    width: 100%;
+    border-radius: 0 0 10px 10px
+  }
+
+  #header20 .menu20 .menu20Content {
+    display: none;
+    cursor: initial;
+    overflow: hidden;
+    padding: 0
+  }
+
+  #header20 .menu20 .menu20Content .discover {
+    line-height: 62px;
+    font-size: 1em;
+    float: none;
+    cursor: pointer
+  }
+
+  #header20 .menu20 .menu20Content .title {
+    font-size: 1em;
+    line-height: 1em;
+    clear: both;
+    padding: 1em;
+    box-sizing: border-box;
+    color: #0050d7;
+    height: 55px
+  }
+
+  #header20 .menu20 .menu20Content .title.noL3 {
+    padding: 0 !important
+  }
+
+  #header20 .menu20 .menu20Content .title.noL3 a {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 1em
+  }
+
+  #header20 .menu20 .menu20Content .title a {
+    padding: 0
+  }
+
+  body.ar #header20 .menu20 .menu20Content .title a {
+    padding: 0;
+    float: right
+  }
+
+  #header20 .menu20 .menu20Content .title.hovered,
+  #header20 .menu20 .menu20Content .title:hover {
+    color: #000;
+    background: #bbeef9
+  }
+
+  #header20 .menu20 .menu20Content .title.hovered>a,
+  #header20 .menu20 .menu20Content .title:hover {
+    color: #000
+  }
+
+  #header20 .menu20 .menu20Content .title.hovered:after,
+  #header20 .menu20 .menu20Content .title:hover:after {
+    content: "";
+    float: right;
+    font-size: 1.6em;
+    font-weight: 900;
+    margin-right: .1em;
+    height: 18px;
+    width: 18px;
+    transform: rotate(-90deg);
+    position: relative;
+    animation: .4s animateleft
+  }
+
+  #header20 .menu20 .menu20Content .title.hovered.noL3:after,
+  #header20 .menu20 .menu20Content .title:hover.noL3:after {
+    background: 0 0;
+    float: none;
+    display: block
+  }
+
+  #header20 .menu20 .menu20Content .l3Title {
+    margin: 1em 0 0 8px;
+    width: 100%
+  }
+
+  #header20 .menu20 .menu20Content .l3 {
+    height: 300px
+  }
+
+  #header20 .menu20 .menu20Content .l3 li {
+    padding-left: 1em;
+    box-sizing: border-box
+  }
+
+  #header20 .menu20 .menu20Content hr {
+    width: 98%;
+    clear: both;
+    border-color: #ccc;
+    margin: 0
+  }
+
+  #header20 .menu20 .menu20Content .quickAction {
+    color: #122844;
+    line-height: 62px
+  }
+
+  #header20 .menu20 .menu20Content .offBg2 hr {
+    margin-top: 0;
+    border-color: #bef1ff
+  }
+
+  #header20 .menu20 .menu20Content .fakeColumn {
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    z-index: 0;
+    width: 250px
+  }
+
+  #header20 .menu20 .menu20Content .fakeColumn.fC2 {
+    margin-left: calc((4.5/12 * 100%) - 5 * 1px)
+  }
+
+  #header20 .menu20 .menu20Content .fakeColumn.fC3 {
+    margin-left: calc(((4.5/12 * 100%) - 5 * 1px)*2)
+  }
+
+  #header20 .menu20 .menu20Content ul {
+    position: relative
+  }
+
+  #header20 .menu20 .menu20Content ul:not(.l3) {
+    margin: 2em 0
+  }
+
+  #header20 .menu20 .menu20Content ul.l2 {
+    margin: .5em 0 2em;
+    padding: 0
+  }
+
+  #header20 .menu20 .menu20Content ul li:not(.col-s-6) {
+    width: 100%;
+    float: none;
+    padding: 0
+  }
+
+  #header20 .menu20 .menu20Content ul li:not(.col-s-6) .content {
+    display: none;
+    position: absolute !important;
+    right: 40px;
+    top: 0
+  }
+
+  #header20 .menu20 .menu20Content ul li:not(.col-s-6).hovered .content,
+  #header20 .menu20 .menu20Content ul li:not(.col-s-6):hover .content {
+    display: block;
+    z-index: 1
+  }
+
+  #header20 .offBg {
+    background-color: #343399
+  }
+
+  #header20 .offBg2 {
+    background-color: #ddf7ff
+  }
+
+  #header20 .a5efd {
+    animation: .8s opac
+  }
+
+  @keyframes opac {
+    from {
+      opacity: 0
+    }
+
+    to {
+      opacity: 1
+    }
+  }
+
+  #header20 .a5etf {
+    position: relative;
+    animation: .4s animatetop
+  }
+
+  @keyframes animatetop {
+    from {
+      top: -300px;
+      opacity: 0
+    }
+
+    to {
+      top: 0;
+      opacity: 1
+    }
+  }
+
+  #header20 .a5elt {
+    position: relative;
+    animation: .4s animateleft
+  }
+
+  @keyframes animateleft {
+    from {
+      left: -300px;
+      opacity: 0
+    }
+
+    to {
+      left: 0;
+      opacity: 1
+    }
+  }
+
+  #header20 .oHide {
+    overflow: hidden
+  }
+
+  #header20 .leftLightBlueBorder {
+    box-shadow: #a1a9ff -3px 0 0 0
+  }
+
+  #header20 .rightLightBlueBorder {
+    box-shadow: #a1a9ff 3px 0 0 0
+  }
+
+  #header20 .ham,
+  #header20 .m-show,
+  #header20 .s-hide {
+    display: none
+  }
+
+  #header20 .v2 .menu20Content .l2 {
+    margin-top: 2em !important
+  }
+
+  #header20 .l-show {
+    display: block
+  }
+
+  #header20 .s-show {
+    display: hide
+  }
+}
+
+@media screen and (max-width:991px) {
+  .menu20 .menu20Content .title {
+    box-sizing: border-box
+  }
+
+  .menu20 .menu20Content .title a {
+    padding-left: .5em !important
+  }
+
+  #header20 .eastSide a,
+  #header20 .menu20 .menu20Content ul.l3 li a {
+    color: #0050d7;
+    font-weight: 700;
+    text-decoration: none
+  }
+
+  main#main {
+    margin: 50px 0 0 !important
+  }
+
+  #header20 {
+    z-index: 999999999;
+    box-shadow: rgba(0, 0, 0, .3) 0 0 3px 0
+  }
+
+  #header20 .baseline,
+  #header20 .contentTitle,
+  #header20 .eastSide .quickAction,
+  #header20 .eastSide hr,
+  #header20 .menu20 .menu20Content .title:not(.noL3).hidd:before,
+  #header20 .menu20 .menu20Content ul.l3 .l3Title,
+  #header20 .menu20 .menu20Content ul.l3 li a span,
+  #header20 .offBg #ucartzLogo img,
+  #header20 .support,
+  #header20 .westSide .l2 a span,
+  #header20 .westSide .txtRight a,
+  #header20 hr {
+    display: none
+  }
+
+  #header20 .menu20 .menu20Content .title,
+  #header20 .menu20 .menu20Content .title a,
+  #header20 .westSide .l2 a {
+    color: #0050d7;
+    padding: .5em;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none
+  }
+
+  #header20 .westSide .l2 a:hover {
+    color: #122844
+  }
+
+  #header20 .eastSide {
+    background-color: #ddf7ff;
+    margin: 0 !important;
+    width: 100% !important
+  }
+
+  #header20 .eastSide a {
+    padding: .5em 1.5em
+  }
+
+  #header20 #profilIcon {
+    display: block !important;
+    float: right;
+    margin-right: -1em
+  }
+
+  #header20 #profileContainer {
+    background: #def8ff;
+    padding: 1em;
+    box-sizing: border-box;
+    position: absolute;
+    width: 100%
+  }
+
+  #header20 #profileContainer .card {
+    background: #fff;
+    box-shadow: 0 0 6px #000E9C1A;
+    border-radius: 10px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0;
+    text-align: center
+  }
+
+  #header20 #profileContainer .card p {
+    text-align: left
+  }
+
+  #header20 #profileContainer .card img {
+    max-width: 120px;
+    margin-top: 1em
+  }
+
+  #header20 #profileContainer .card .link20 {
+    padding: 1em;
+    display: block
+  }
+
+  #header20 .hamburger {
+    display: inline-block;
+    margin: 0 8px 16px 0;
+    cursor: pointer
+  }
+
+  #header20 .hamburger .line {
+    width: 13px;
+    height: 2px;
+    background-color: #0050d7;
+    display: block;
+    margin: 3px auto;
+    -webkit-transition: .3s ease-in-out;
+    -o-transition: .3s ease-in-out;
+    transition: .3s ease-in-out
+  }
+
+  #header20 .hamburger:hover {
+    cursor: pointer
+  }
+
+  #header20 .hamburger.is-active .line:nth-child(2) {
+    opacity: 0
+  }
+
+  #header20 .hamburger.is-active .line:first-child {
+    -webkit-transform: translateY(5px) rotate(45deg);
+    -ms-transform: translateY(5px) rotate(45deg);
+    -o-transform: translateY(5px) rotate(45deg);
+    transform: translateY(5px) rotate(45deg)
+  }
+
+  #header20 .hamburger.is-active .line:nth-child(3) {
+    -webkit-transform: translateY(-5px) rotate(-45deg);
+    -ms-transform: translateY(-5px) rotate(-45deg);
+    -o-transform: translateY(-5px) rotate(-45deg);
+    transform: translateY(-5px) rotate(-45deg)
+  }
+
+  #header20 .offBg {
+    background: #fff;
+    height: 51px
+  }
+
+  #header20 .offBg #ucartzLogo:before {
+    content: "";
+    background: url("https://www.ucartz.com/img/header/chevron.svg") center center no-repeat;
+    height: 51px;
+    width: 198px;
+    display: inline-block
+  }
+
+  @keyframes animatetop {
+    from {
+      top: -300px;
+      opacity: 0
+    }
+
+    to {
+      top: 0;
+      opacity: 1
+    }
+  }
+
+  #header20 .menu20 {
+    display: none;
+    position: relative;
+    z-index: 9;
+    background: #fff
+  }
+
+  #header20 .menu20 .row {
+    margin: 0;
+    padding: 0
+  }
+
+  #header20 .menu20.is-active {
+    display: block;
+    animation: .4s animateleft
+  }
+
+  #header20 .menu20 .menu20Content {
+    display: none;
+    position: relative;
+    animation: .4s animateleft
+  }
+
+  #header20 .menu20 .menu20Content.is-active,
+  #header20 .mobileSupportMenu {
+    display: block
+  }
+
+  #header20 .menu20 .menu20Content ul.l3 {
+    display: none;
+    overflow: hidden;
+    padding: 0 0 0 1em
+  }
+
+  #header20 .menu20 .menu20Content ul.l3 li {
+    position: relative;
+    animation: .4s animatetop
+  }
+
+  #header20 .menu20 .menu20Content .title a:hover,
+  #header20 .menu20 .menu20Content .title:hover,
+  #header20 .menu20 .menu20Content ul.l3 li a:hover {
+    color: #00185e !important
+  }
+
+  #header20 .menu20 .menu20Content .title,
+  #header20 .menu20 .menu20Content ul.l2 li {
+    width: 100%
+  }
+
+  #header20 .menu20 .menu20Content .title:not(.noL3):before,
+  #header20 .menu20 .menuTitle:after {
+    content: "";
+    float: right;
+    font-size: 1.6em;
+    font-weight: 900;
+    height: 18px;
+    width: 18px;
+    position: relative;
+    animation: .4s animateleft;
+    background: url("https://www.ucartz.com/img/header/chevron.svg") center center no-repeat
+  }
+
+  #header20 .menu20 .menu20Content .title a,
+  #header20 .menu20 .menu20Content .title a a {
+    padding: 0
+  }
+
+  #header20 .menu20 .menu20Content .title:not(.noL3):before {
+    margin: 0 1em .1em .5em
+  }
+
+  #header20 .menu20 .menu20Content .title:not(.noL3).active:before {
+    transform: rotate(180deg)
+  }
+
+  #header20 .menu20 .menu20Content .title:not(.noL3).nbfr:before {
+    background: 0 0
+  }
+
+  #header20 .menu20 .menuTitle {
+    cursor: pointer;
+    color: #00185e;
+    padding: .5em 1em;
+    font-weight: 700;
+    display: inline-block;
+    width: 100%;
+    border-bottom: 1px solid #bbb;
+    box-sizing: border-box;
+    text-decoration: none
+  }
+
+  #header20 .menu20 .menuTitle:after {
+    margin: .15em .1em 0;
+    transform: rotate(-90deg)
+  }
+
+  @keyframes animateleft {
+    from {
+      left: -300px;
+      opacity: 0
+    }
+
+    to {
+      left: 0;
+      opacity: 1
+    }
+  }
+
+  #header20 .menu20 .menuTitle.active {
+    color: #00185e;
+    font-weight: bolder
+  }
+
+  #header20 .menu20 .menuTitle.active:after {
+    float: left;
+    transform: rotate(90deg);
+    margin-left: -5px
+  }
+
+  #header20 .menu20 ul {
+    padding: 0;
+    margin: 0;
+    width: 100%
+  }
+
+  #header20 .menu20 ul li {
+    list-style: none;
+    width: 100%
+  }
+
+  #header20 .menu20 ul li a {
+    box-sizing: border-box;
+    font-size: 14px
+  }
+
+  #header20 .mobileSupportMenu .menu20,
+  #header20 .mobileSupportMenu .menu20 .menu20Content {
+    background-color: #000e9c
+  }
+
+  #header20 .mobileSupportMenu .menu20 .menuTitle {
+    border-color: #0022b2;
+    text-decoration: none
+  }
+
+  #header20 .mobileSupportMenu .menu20 .menuTitle:after {
+    background: url("https://www.ucartz.com/img/header/chevron.svg") center center no-repeat
+  }
+
+  body div#main {
+    margin: 50px auto 0 !important
+  }
+}
+
+div.dialog-off-canvas-main-canvas #header {
+  min-height: initial !important
+}
+
+#header #languageChooser,
+#header20 #languageChooser,
+header #languageChooser {
+  display: inline-block;
+  outline: 0
+}
+
+#header a#languageChooser,
+#header span#languageChooser,
+#header20 a#languageChooser,
+#header20 span#languageChooser,
+header a#languageChooser,
+header span#languageChooser {
+  width: 30px;
+  height: 26px;
+  margin: -2px 10px 0 5px;
+  background-size: 25px;
+  border: none;
+  background-repeat: no-repeat
+}
+
+.ucartz-new-btn {
+  position: absolute;
+  border-radius: 6px;
+  padding: 2px 6px;
+  background: #f44336;
+  letter-spacing: 1px;
+  font-size: 11px;
+  color: #fff;
+  line-height: 15px !important
+}
+
+.menu20Content {
+  position: absolute;
+  background-color: #fff;
+  z-index: 1000;
+  border: 1px solid #ddd
+}
+
+.l1:hover .menu20Content {
+  display: block
+}
+
+.category-scroll::-webkit-scrollbar,
+.subcategory-scroll::-webkit-scrollbar {
+  width: 4px
+}
+
+.category-scroll::-webkit-scrollbar-track,
+.subcategory-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1
+}
+
+.category-scroll::-webkit-scrollbar-thumb,
+.subcategory-scroll::-webkit-scrollbar-thumb {
+  background: #c0bdbd
+}
+
+.category-scroll::-webkit-scrollbar-thumb:hover,
+.subcategory-scroll::-webkit-scrollbar-thumb:hover {
+  background: #c0bdbd
+}
+
+.category-scroll,
+.subcategory-scroll {
+  overflow-y: scroll
+}
+
+.brands-container {
+  padding-left: 20px
+}
+
+#header20 .menu20 ul li .menu20Content .subcategory-container a {
+  font-weight: 400
+}
+
+body.ar #header20 .menu20 ul li .menu20Content .subcategory-container a {
+  text-align: right;
+  float: right
+}
+
+.displayFlex {
+  display: flex !important
+}
+
+.rtl {
+  direction: rtl !important
+}
+
+.ar-margin-left {
+  margin-left: 900px !important
+}
+
+body .category-wrap li#header20 {
+  left: 0;
+  z-index: 1000
+}
+
+body .category-wrap li {
+  z-index: 1001
+}
+
+body .category-wrap {
+  li:not(:last-child) {
+    margin-right: 20px;
+    display: flex;
+  }
+}
+
+body.ar .category-wrap li#header20 {
+  right: 0
+}
+
+body.ar .category-wrap {
+  float: none;
+  margin-right: 150px
+}
+
+#header20 .menu20 ul li .menu20Content,
+body.ar #header20 .menu20 ul li {
+  float: right
+}
+
+body.ar #header20 .menu20 ul li:hover .menu20Content {
+  left: 240px
+}

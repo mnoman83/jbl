@@ -1,0 +1,205 @@
+@import '../../../../../assets/CSS/colors.scss';
+
+
+.return-items {
+    padding: 16px;
+
+    .title {
+        font-weight: 700;
+        margin-bottom: 8px;
+        font-size: 18px;
+        color: $gray_clr;
+        font-family: Poppins;
+    }
+
+    .subtitle {
+        font-weight: 400;
+        margin-bottom: 16px;
+        font-size: 13px;
+        color: $black;
+        font-family: Poppins;
+    }
+
+    .desktop-view {
+        // display: table;
+        width: 100%;
+
+        .header-cell {
+            font-family: Poppins;
+            font-size: 14px;
+            font-weight: 500;
+            line-height: 21px;
+            // text-align: left;
+
+        }
+
+        .body-cell {
+            font-family: Poppins;
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 18px;
+            // text-align: left;
+        }
+
+        .product-image {
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+        }
+
+        .no-image {
+            font-size: 0.85rem;
+            color: $gray_clr_othr;
+        }
+
+        .status {
+            &.pending {
+                color: $prnding_clr;
+            }
+
+            &.approved {
+                color: $completed_clr;
+            }
+        }
+
+        table {
+            thead {
+              // border: 1px solid #B2B6B7;
+              // border-radius: 10px;
+      
+              tr {
+                th {
+                  &.header-cell {
+                    background-color: #f3f3f5;
+                    color: #3f3e3e;
+                  }
+      
+                  &:first-child {
+                    border-left: none;
+                  }
+      
+                  &:last-child {
+                    border-right: none;
+                  }
+                }
+              }
+            }
+      
+            // tbody {
+            //   tr {
+            //     td {
+            //       &:last-child {
+            //         border-bottom: none;
+            //       }
+            //     }
+            //   }
+            // }
+          }
+    }
+
+    .mobile-view {
+        display: none;
+    }
+
+    .table-container {
+        margin-bottom: 16px;
+        border: 1px solid $light_gray;
+        border-radius: 8px;
+        overflow: hidden;
+
+        .MuiTable-root {
+            width: 100%;
+        }
+
+        .MuiTableCell-root {
+            padding: 10px;
+            border-right: 1px solid $light_gray;
+            font-family: Poppins;
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 18px;
+            text-align: center;
+
+            &.header {
+                font-weight: bold;
+                // color: $gray_clr;
+                width: 40%;
+                background-color: #f3f3f5;
+            color: #3f3e3e;
+            }
+
+        }
+    }
+
+    @media (max-width: 650px) {
+
+    .desktop-view {
+        display: none;
+    }
+
+    .mobile-view {
+        display: block;
+
+        .table-container {
+            margin-bottom: 1.5rem;
+            border-radius: 4px;
+
+            table {
+                width: 100%;
+                background-color: $white;
+
+
+                tbody {
+                    tr {
+                        align-items: center;
+                        border-bottom: 1px solid $light_gray;
+
+                        &:last-child {
+                            border-bottom: none;
+                        }
+
+                        td {
+
+                            &.header {
+                                font-family: Poppins;
+                                font-size: 14px;
+                                font-weight: 500;
+                                line-height: 21px;
+                                text-align: start;
+                                border-right: 1px solid $light_gray;
+                                width:50%
+                            }
+
+                            .product-image {
+                                width: 50px;
+                                height: 50px;
+                                object-fit: cover;
+                                border-radius: 4px;
+                            }
+
+                            .no-image {
+                                font-size: 0.85rem;
+                                color: $gray_clr_othr;
+                            }
+
+                            .status {
+                                &.pending {
+                                    color: $prnding_clr;
+                                }
+
+                                &.approved {
+                                    color: $completed_clr;
+                                }
+
+                                &.cancelled {
+                                    color: $cancel_clr;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+}

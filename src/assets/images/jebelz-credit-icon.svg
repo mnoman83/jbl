@@ -1,0 +1,23 @@
+<svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_121_77)">
+<mask id="mask0_121_77" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="17" height="16">
+<path d="M16.3254 0H0.134949V16H16.3254V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_121_77)">
+<path d="M15.6934 6.33862H6.24896V13.0053H15.6934V6.33862Z" fill="#00B4D7"/>
+<path d="M14.259 2.66675H2.11618C1.37103 2.66675 0.766968 3.2637 0.766968 4.00008V12.0001C0.766968 12.7364 1.37103 13.3334 2.11618 13.3334H14.259C15.0041 13.3334 15.6082 12.7364 15.6082 12.0001V4.00008C15.6082 3.2637 15.0041 2.66675 14.259 2.66675Z" stroke="#404553" stroke-width="1.25"/>
+<path d="M1.44324 6.34521H2.10705" stroke="#404553" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M10.1008 6.3457H15.1023" stroke="#404553" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M6.67249 7.65942L7.79814 9.08479" stroke="#404553" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M5.17464 7.83887L3.83826 9.08697" stroke="#404553" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M5.91119 12.8332V3.1665" stroke="#404553" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M6.20197 6.49391C7.58214 4.48142 9.59485 5.0646 9.59485 6.33667C9.59485 7.66204 7.77819 8.33499 6.20197 6.49391Z" stroke="#404553" stroke-width="1.25"/>
+<path d="M5.58693 6.49391C4.20676 4.48142 2.19403 5.0646 2.19403 6.33667C2.19403 7.66204 4.01071 8.33499 5.58693 6.49391Z" stroke="#404553" stroke-width="1.25"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_121_77">
+<rect width="17" height="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
